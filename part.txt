@@ -1,0 +1,56 @@
+,
+	"advanced": {
+    "minecraft:lava": {
+      
+      "sliceanddice:fertilizer": {
+        "results": {
+          "*": [
+            {
+              "id": "minecraft:calcite",
+              "weight": 1.0
+            }
+          ]
+        }
+      },
+      "kubejs:heated_lava": {
+        "results": {
+          "*": [
+            {
+              "id": "minecraft:netherrack",
+              "weight": 1.0
+            }
+          ]
+        }
+      }
+    },
+    "minecraft:water": {
+      "kubejs:heated_lava": {
+        "results": {
+          "*": [
+            {
+              "id": "minecraft:cobbled_deepslate",
+              "weight": 1.0
+            }
+          ]
+        }
+      }
+    },
+    "kubejs:heated_lava": {
+        "b:minecraft:blue_ice": {
+          "results": {
+            "*": [
+              {
+                "id": "minecraft:magma_block",
+                "weight": 1.0
+              }
+            ]
+          }
+    
+      }
+    }
+  }
+
+  https://github.com/PssbleTrngle/SliceAndDice 
+what is the fluid registry for fertilizer
+
+.\gradlew.bat build
