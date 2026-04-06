@@ -1,0 +1,10 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="LGPL-2.1"
+
+[[mods]]
+modId="myfluids"
+version="1.0.3"
+displayName="My Fluid Interactions"
+authors="YourName"
+description="Adds heated lava and fertilizer fluid interactions."
